@@ -1,5 +1,7 @@
 # Harnessie Engine Wrappers
 
+[![Project Status: Suspended – Initial development has started, but there has not yet been a stable, usable release; work has been stopped for the time being but the author(s) intend on resuming work.](https://www.repostatus.org/badges/latest/suspended.svg)](https://www.repostatus.org/#suspended)
+
 Probe-gated operator-side engine containment. A wrapper is admitted only when its probe verifies the stated confinement contract on the machine where it will run. No passing probe means no run.
 
 This repository is the separate delivery surface approved by [Harnessie AIDR-0008](https://github.com/snapsynapse/harnessie/blob/main/decisions/AIDR-0008-operator-side-engine-wrapper-containment.md). The initial seed is freshly authored. It does not copy or adapt code from community pull requests. Ideas are credited generously; code lands only through its author's consenting contribution.
